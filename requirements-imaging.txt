@@ -1,0 +1,5 @@
+-r requirements.txt
+nibabel==5.4.2
+pydicom==3.0.2
+TotalSegmentator==2.13.0
+SimpleITK

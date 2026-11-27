@@ -1,0 +1,23 @@
+{
+  "levels": [
+    "L3",
+    "L4",
+    "L5"
+  ],
+  "surface": {
+    "method": "project_sinc",
+    "closing_radius_mm": 1.0,
+    "sinc_iterations_before": 40,
+    "sinc_iterations_after": 20,
+    "sinc_pass_band": 0.01,
+    "keep_face_fraction": 0.4,
+    "max_volume_change": 0.05,
+    "max_smooth_displacement_mm": 2.0
+  },
+  "anatomy": {
+    "fit_smoothed_surfaces": true,
+    "disc_radius_scale": 0.9,
+    "nucleus_area_fraction": 0.4,
+    "endplate_thickness_mm": 0.8
+  }
+}

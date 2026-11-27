@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "source_python_files": 129,
+  "patient_models_CT_weights_native_binaries_found": [],
+  "private_home_or_manual_patient_name_found": [],
+  "test": "tests/smoke.py",
+  "note": "PatientName/UID attribute-reading code remains necessary for private DICOM intake; no actual DICOM values are exported."
+}

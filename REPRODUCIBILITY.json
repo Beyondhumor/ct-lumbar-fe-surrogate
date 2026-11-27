@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-27",
+  "fresh_original_FE_replay": {
+    "designs": 104,
+    "load_cases": 936,
+    "max_absolute_difference": 0.0
+  },
+  "portable_source_checks": {
+    "designs": 8,
+    "max_absolute_difference": 5.8832938520936295e-12,
+    "max_model_coordinate_difference_mm": 2.842170943040401e-14
+  },
+  "synthetic_example": {
+    "actual_FE_solver": true,
+    "patient_data": false,
+    "n_outputs": 116
+  },
+  "parent_generation_and_training": {
+    "passed": true,
+    "fresh_batch_n": 1,
+    "batch_output_heads": 92,
+    "batch_max_absolute_difference": 6.772893357265275e-11,
+    "parent_training_split": [
+      128,
+      32,
+      32
+    ],
+    "test_statistic_max_abs_difference": 1.0800249583553523e-12,
+    "test_used_in_training_or_selection": false
+  },
+  "ridge_fold_statistic_reconstruction_max_difference": 0.0,
+  "meaning": "Numerical reproducibility, not independent biological validation."
+}

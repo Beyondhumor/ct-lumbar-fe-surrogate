@@ -1,0 +1,731 @@
+{
+  "purpose": "Source snapshot and path-only portability edits; wrapper files are separately authored. Original exact source is retained in the private archive. No patient geometry, CT, learned prior or trained patient model is distributed here.",
+  "files": [
+    {
+      "path": "research/no_cl_bundle/modeling/analysis_engine.py",
+      "original_sha256": "4e3385a6f669aed0f20fb1973d192a68a42fbeb5adc014fbfb6221390df5e303",
+      "distributed_sha256": "0916ea9eeb3146de07b16b7fb3ef0d149dfe8ac35ef6852045953e1d27afdd38",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/app.py",
+      "original_sha256": "7791154b26ac1c195f96d562cea6bf5f96878654dd51f5f5a33b4d198f056ae3",
+      "distributed_sha256": "7791154b26ac1c195f96d562cea6bf5f96878654dd51f5f5a33b4d198f056ae3",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/bone_stops.py",
+      "original_sha256": "64da52bc1586ed1b7449703489ec54ebd3f9f900853162388f78ea1b3a5f0f24",
+      "distributed_sha256": "9226815820f4e5cd6fd7ccdbc05b1574395ecacfb13a54492352366c102cb010",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/catalog.py",
+      "original_sha256": "9639c8d34de3e37a3d49b3b0654a2f86badcd78e798adb2f0f0a35ec7de5a3ab",
+      "distributed_sha256": "52024d18f36ce5769bde7a7d7699370c06caf60cae9e33eec483f358cf231add",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/comparison.py",
+      "original_sha256": "e180d08c8de6a917cbb3c5e87cf0926dca20405106606ef5a8f6d01b8f2bea73",
+      "distributed_sha256": "2148eb9a412f07c408a7ca0270cefc3ad7717b56f17789b3584dcd1b5ba01c4e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/dhi_preview.py",
+      "original_sha256": "14eec01c0be9620891af4dc7c166af0a25b9ff0a5ee51295144076b522fc8c1c",
+      "distributed_sha256": "53a5ae3517a9f1f2352c023eb8ffbc4ea2b6d288a3f148b794f4e5be50cd9e44",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/dhi_report.py",
+      "original_sha256": "142f225634be9b63a6bf9a5104c8e5c1a9a0251dc7e3282bd07e5cea01c6edb0",
+      "distributed_sha256": "a7003bcc2b95d9e954c24f2497ac79512e7925708f3ed16d3ca90a25d4e9966b",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/field_preview.py",
+      "original_sha256": "23a9ba6ec77dd9f40ba6229cb9614a3f69a209797e8b886906131af16bcf0854",
+      "distributed_sha256": "c4ef9e390745f0d1949bf57e074d85dc2527fe5e9a784870145cc7dbd0203ef5",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/follower_loading.py",
+      "original_sha256": "d2285dfe740b0d97185c04a2fcef9c7d0d9a800ab85d97a4a9e8669eccb7297e",
+      "distributed_sha256": "3bd3fe08f77b93d46c7662e3dd3095bea901f35be10e98622fac763f080e3694",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/geometry_model.py",
+      "original_sha256": "592252ca8d6cbafd5facb13a80ce1e26585b266ff8c99c6b784a12805ba90296",
+      "distributed_sha256": "6f97d0c3a84c268ea99c23e1adf1d47d3fc70c013a415965e796f749da03cce5",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/geometry_review.py",
+      "original_sha256": "f6343d917cfb3443a28ddf308a4f33ee881339d35e963e12c09ee59ba6bc0db8",
+      "distributed_sha256": "59db8b588169fe6655f448444aa3b731a1ddcf3a32f6a7f8b8cc4e60d1216f06",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/preview.py",
+      "original_sha256": "a4cb3d16e7d9571263235572844c2343c7547ea4550a6552d2879a0e574d6633",
+      "distributed_sha256": "36497a488bd64782445c29e79c7d02ac415aa3501360c8f0ed2fc7220dbf4c45",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/report.py",
+      "original_sha256": "45100910a40acfe7800fcc6074527c9f4db0d0a81a88aa2b1ceed6df4259ea69",
+      "distributed_sha256": "973d25c23eba0fa704c752d6ef9485e8dc652a1fdd3b7be1b59dcdaf9df8b8b9",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom107_diagnostics.py",
+      "original_sha256": "bc5e3005009014eea49dff3c2734a584c0231002bf1b74e6787905e6a8c6dd40",
+      "distributed_sha256": "94778c4cf36b417ea5a2d697e5880316440b28bef41b7f470cfbca39f226a5cd",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom107_quadratic.py",
+      "original_sha256": "c90782210258a22ba9a316dd12d5b1466e470bb5c7aaeee4ddb15d0dbc20d04e",
+      "distributed_sha256": "fc74121434007fa6f9ec643faf8d942f996822b7a7433d82b0335de9d0bb6202",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom108_capsular_gauge.py",
+      "original_sha256": "ba4108fce77e013771e5dfd704a0ce0e8d22ad7247ee582be5e508bd42d3efac",
+      "distributed_sha256": "5d9cd1e99bcdefbab34c0ed2157ec7282d40bf12e57e64e8461c095f3e2d5387",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom108_engine.py",
+      "original_sha256": "91d3f96cf28ebb08543a7a2242b3bb09512364d6774c129915b6f927964e608f",
+      "distributed_sha256": "e199cb46878e98e59887e1a83d0490514f1dec567ddcdcc32ca5390f9140dbf1",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom109_gauss_post.py",
+      "original_sha256": "7988d13057738757a1c9934ae609587d393aba5b8a24b48b94b2d973ad5dca93",
+      "distributed_sha256": "07db0193cd23f3341fdbf40dc1f5cc1bf0e121cde2fcd9ee417e46229cfe0f16",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/solver_patch.py",
+      "original_sha256": "99c1ef7af17d104362bf78a550fd040a497fd780212e1c0c88413d2314166d48",
+      "distributed_sha256": "24de8eb745f1c6399b443dbf67e53f01c23f805516fca20321ff20b75d8a74da",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/verification.py",
+      "original_sha256": "6999fc8d4aff6b6c5e9076842466fcdc607ef902be3dfe780ee848a7d41db34c",
+      "distributed_sha256": "ce1e92d44db987622146b2c24d0e9de4240e8e2ea68e88f5ceb6ea3193fd3cac",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/verify_cdb.py",
+      "original_sha256": "9cc6592b0a9a2954ad7f8a22f6b5585dbe159bdef14c5de34885ec455ff57b7b",
+      "distributed_sha256": "dcfc70ddc27765abf445b6af446bc32eec077fd43d9f6099d4af147962ea0895",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/dhi_geometry.py",
+      "original_sha256": "c8a2a72dc37c90924b863a280156efc71810ddcef775b3b80c886627c667206b",
+      "distributed_sha256": "de302d2a51305eded6903d5b690cb6d6773b318c54ea1a3264fd00ac0675218a",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/disc_mesh.py",
+      "original_sha256": "dc9c41f606c72dafcdbaa5e890acf1aadf1fefda671d2838d2e24717c14318e8",
+      "distributed_sha256": "1dfe76d09f3f56ccc0062375be8ee4adc1121276479e0c5f2dc129576194aa13",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/facet_rebuild.py",
+      "original_sha256": "62d5ea68d37dc0f8eccfaeefebca8e6a938db5b91f43bd4848a4cbc740189cec",
+      "distributed_sha256": "8c01454fa14574d23685318da34815aec57ba6557839d67e40c84cc0da3c977e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/geometry.py",
+      "original_sha256": "d84c9a79736d40e113706a5a5cb1210bacff2437a4734751325c1b8fa2320310",
+      "distributed_sha256": "d84c9a79736d40e113706a5a5cb1210bacff2437a4734751325c1b8fa2320310",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/postprocess.py",
+      "original_sha256": "eedb1c0355ce75168b2c002f83264b81d63aac263d8951049acab85c06368113",
+      "distributed_sha256": "bc941f36578467469327ac3320a3b4557b227aa2cc7380f0730d657573f9400b",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/rom106_research/solver.py",
+      "original_sha256": "be9359e076514768e16352aa634c195b8e0281f208ef637317ef5ffa6f66fe81",
+      "distributed_sha256": "be9359e076514768e16352aa634c195b8e0281f208ef637317ef5ffa6f66fe81",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/anatomy.py",
+      "original_sha256": "4cf740fbf91b696d6cc765df237363397a0137171113dbba7ade16dde8387944",
+      "distributed_sha256": "14fbcc11eef884dde98a7865ce8dce8302bbe59bfdc7a006869bc74d24a04eb5",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/bodyfit.py",
+      "original_sha256": "578fac497469645e363e7d4487e06c5d39ab5b4bc6a2de90582260675c9eca03",
+      "distributed_sha256": "0ec5766d3ca27fac74039dbbefa0ee488b2b2995edc58d62fae2a0c7f3e34843",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/bone_partition.py",
+      "original_sha256": "7849c3d7dea1daac50fd027d57a5726244f0004609ca5da9bd95a5521d045885",
+      "distributed_sha256": "175d262461ab1a1bbd08d4b694314e16098fdc4e88be5919260ac9c5f86644d4",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/cad_accuracy.py",
+      "original_sha256": "72eab8691de757e25ad309d0413e49c1ab659e73e5a9af0d9306aa6c5a92b228",
+      "distributed_sha256": "40cfdadf1034b7beff2d00a6f3062603be0cdd2538355bf6b5eee23047f85645",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/cad_patches.py",
+      "original_sha256": "148a63c62053183ae7b4d90177dd88b2852956bb8ca3d2f13383229384ea5357",
+      "distributed_sha256": "6cb753f07607dc5f2e5f6d07981452451eeccd070a67f084c4e8e7357699adbf",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/cad_sampling.py",
+      "original_sha256": "a13a7cc7db1fb9f86b34ba22b29c8ccbd51be61433c456dad55a226591ba8983",
+      "distributed_sha256": "7d83a88e760ca6a80e2675d2b06ec9b846d119e2a8e65a9fec3752dd79dc62c7",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/common.py",
+      "original_sha256": "67f6816003339086c0d42e8c843c5eeddc08aedaf4529afd6e0447b280f816ad",
+      "distributed_sha256": "6520342de6d95a7283d029521f59cb1dce6de67afab58208844b03a26f952e23",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/components.py",
+      "original_sha256": "6cf555a93772b2dbd53a39bbc259542fb8c70d95adfef01b17619a451f4bafe5",
+      "distributed_sha256": "1098b9461d7ad286e48c6a35150f50af13fda329823b7b557855ed41771f0bfd",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/disc_footprint.py",
+      "original_sha256": "241fad2d336de6e3c1b884ccabccb422da251f76588a0d07ca99e8e7286457a3",
+      "distributed_sha256": "62d9144d3629945934f98d40ec5cfb2086f7b1d7e99c4d2bb95118f3ed7266b3",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/facet_cartilage.py",
+      "original_sha256": "ddd678adbb888294411937ed41c150f6819aa3e2e1ecdd992f1288a366f79770",
+      "distributed_sha256": "4842239f1f6364c06f38cfa7d2bb11077dcad0de51ace2f12623237213bc8f8e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/facet_overlay.py",
+      "original_sha256": "1184a68d0b1696b051417616947de46b811b788bf77ec725e5ea2bddef46d3f5",
+      "distributed_sha256": "033d00cce10a82cdbdbe9755c9e38623a2c2a4f8d3727e245fdb6673a3afc2d9",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/geometry_checks.py",
+      "original_sha256": "7497d261ebb71b60d22f9f60aa9523670090f136ad1b0722b243807831472d9d",
+      "distributed_sha256": "7497d261ebb71b60d22f9f60aa9523670090f136ad1b0722b243807831472d9d",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/imaging.py",
+      "original_sha256": "8c519a449ffd34d0ac7eac1fad0b29078fa67508396da74712e5375f447b1aee",
+      "distributed_sha256": "12e1edeab8a1a2da108177c04135849ca7309698ff9f7490a03c080160779e02",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/inference.py",
+      "original_sha256": "792a1a992ba03e790e6b8a9f58715b5005837cdabf17ac2dbe16df5dde4d571f",
+      "distributed_sha256": "541ee4b4241108b15389d1326d0054a5535c72aa47f842b1becc80d83edd3d35",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/ligament_priors.py",
+      "original_sha256": "101c658c8a0468930c6e696da034051266cd98e868eb0148d491c4ad562beb32",
+      "distributed_sha256": "d76845b49bb07aa8e43398f75b8db24bbce3ea5c4838a6eb78ff262bcd5f923f",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/meshing.py",
+      "original_sha256": "377e97983a76218ef9265e225478b2e0dec60b55d0c046565cdcf1d234386c4c",
+      "distributed_sha256": "1182bb63aa78bc7b9d37c02fa14fc590e025d9fd40ec165a52e584e7743dbd65",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/mesh_repair.py",
+      "original_sha256": "aa2efc0c22693fe1d342535aac747b040acb626102bf177c14dc334f9d40ee1a",
+      "distributed_sha256": "61e6bcbcf7abc349641ff47dc9f537242d21572e367328f42e6b3f51f4d45180",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/softmesh.py",
+      "original_sha256": "377684c8ff242bac600454d06ca71b58b94843d466cf0b3c1c3cc51d2dbde801",
+      "distributed_sha256": "afc18d46429ef9d470ce715cd8864fcc86200eb5834c07d9740154435c0b7dbe",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/solidworks.py",
+      "original_sha256": "97f8fe2c84637575541a3ed85d72dd26c8d1b8bf0e20d624ec50df650b27301a",
+      "distributed_sha256": "16baeac8fafbaebe94fba0a0d5b436fb1f3eae01172de13d87724f52988df41c",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/surface.py",
+      "original_sha256": "08a51bc0a6ebdf63199f36684f30b378b38aa903f0d577f8d9b859c90d799104",
+      "distributed_sha256": "b2dcb4d88e9f02106d9ac9437a8873395747bc5b32e293828881ed002e2342ec",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/modeling/spinefe/__init__.py",
+      "original_sha256": "84cf913000325ba99847707b64e46790dde848ad62cdcd6f855cff31d58ae8c2",
+      "distributed_sha256": "bbcff89adf3ef5c0ca8bf7b6f2ab3867a949c5bd85cf5bc7d281af3cee90eb8d",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/engine/kinematics_guard.py",
+      "original_sha256": "aa60548b2aba0bf604b402f53001b6c90f4f448b665506442182963c9fcdeb7d",
+      "distributed_sha256": "85961f7394ea11a256b8203fd27cff0a07c89e9477fc937514f9819107126823",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/engine/linear_condense_build.py",
+      "original_sha256": "61b1f34e9d6b86213a66df42546ccc4407322d3b520e81532da79cc4244808c0",
+      "distributed_sha256": "b280952c7cef994fff183f789d839f9ef1a8c4d1ea04488210cf7dca66c20ee6",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/engine/linear_rom_native_verify.py",
+      "original_sha256": "d5d1bcd5242a65fe227efd6586fbbd964f0e6f17103a5f13d522e99d7be911e4",
+      "distributed_sha256": "d5d1bcd5242a65fe227efd6586fbbd964f0e6f17103a5f13d522e99d7be911e4",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/engine/linear_unilateral_reduced.py",
+      "original_sha256": "1ab810ad6dba48b38f4d5b243a1552605607d5dc9971fe0998e6bff48ecae61b",
+      "distributed_sha256": "1ab810ad6dba48b38f4d5b243a1552605607d5dc9971fe0998e6bff48ecae61b",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/engine/package_gui.py",
+      "original_sha256": "00535626266188b7fd829c9152f00c369827aabe401933f6da88009a64ac0bf4",
+      "distributed_sha256": "90ade6d163cdbf11bb8b030e12b46e2a9b99ab430be0b348c08a7d8f128033f8",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/engine/package_runner.py",
+      "original_sha256": "23019856de847b2d72aa79576543a7fc2244070e80af5cb6c098fb86784c18ed",
+      "distributed_sha256": "a1781ef5a92da7b02ee9487806a91dcc9fa3042cb52d0519cf6cee5804d80607",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/engine/strict_linear_trial.py",
+      "original_sha256": "eff3c4795e7e131100254bead6ad2b0517f0cac086b97a459fb15b544eeed813",
+      "distributed_sha256": "eff3c4795e7e131100254bead6ad2b0517f0cac086b97a459fb15b544eeed813",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/adjacent_selfcheck.py",
+      "original_sha256": "b58def02c8d8198257458e3dac5eb1710ac731157c72e8050b030fc07da945b4",
+      "distributed_sha256": "193192a84964ebe818ae74dd862cd336c32551f0f2bba77155f71d62dda129bf",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/audit_study.py",
+      "original_sha256": "d3d1835116f34728f299996b59c6ef28cabcadd41b7351179a4c05c46004804e",
+      "distributed_sha256": "78f8d04e269e7489653e5343720690fa20744165e31d91fdad40223530ee5475",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/compare_physical_metrics.py",
+      "original_sha256": "471a2f28994d640cef2ab3e8f65378d4422b0714b9ae4acb88d0e3a6218a03a5",
+      "distributed_sha256": "2a22bac3e2e00f41392d618fba0e1bfbe25fe0e0cb67413a51eb223a9351869d",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/numerical_boundary_query.py",
+      "original_sha256": "66983ee1d72ec7c3a617057d6288eb1c9e4b14b9dc6b6ff84b3a6f45d91ceb91",
+      "distributed_sha256": "4dfdc5211fc9d1568a256c77008859d2d9bbf931e3a77a087a998a2b8c42847f",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/paired_study.py",
+      "original_sha256": "f57ce3bff507631ee5ec5678ea832d4acab8a1cd121c01a42e246e9b510cebff",
+      "distributed_sha256": "4f95dd9af8f37401c26d6e9ad79c6744b3e7a96598980fe3196333baa3088e0d",
+      "machine_path_literals_replaced": 2
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/plot_and_index.py",
+      "original_sha256": "d877302b5b9ef3030163a4de2b8188a91023ea0ebea44b3fa43a3d9971a646dd",
+      "distributed_sha256": "6feee188f0ad3a9df9a5b26ae038df8df52d53adafea414eb09775334ccce86a",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/reconstruct_skin.py",
+      "original_sha256": "04b67c350c7bf174e73b434e04415c8785dcbed568e74e0f31d8b9e2aba7dc87",
+      "distributed_sha256": "47982573daa5a4f4363395ead73bc87589df890d589962e27cad8377d271501e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/report.py",
+      "original_sha256": "de4e9fddfee205643440d4888d916aae9825931b4957990ed74aad895c01d1d7",
+      "distributed_sha256": "0dcbd936cd0651388816a9723d64e8893e6fba862cfe433eba618fc2e8184c2a",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/screen_replacements.py",
+      "original_sha256": "8582058cca6d52eccb08d1e91c242e2041724bff097c53a31b7bd2dfb8121579",
+      "distributed_sha256": "e47df7cbd7749db08dc5d99c6f0ca19605d8452c3c50d2f442bf6ee8646f40dd",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/summarize_modulus_trial.py",
+      "original_sha256": "013e48f4a88dec3200fc69dd6d3f6ceb3c94897506d1a7afcbb959e2a88bf975",
+      "distributed_sha256": "d4121f2f35339c3c51d0f7ace5da8ae464bec03dfe66262e51202c9fd5ea41f0",
+      "machine_path_literals_replaced": 2
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/trial_dhi_modulus.py",
+      "original_sha256": "8498fcf0c29eb971b196ff0e17859fb3eb7b8d7b059a0ea3fe92c036e94319d9",
+      "distributed_sha256": "4b8b4bf6da6d1e88f16314381a4e6554ee97054e1af34bcbfecf8e8a982176fa",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/unified_geometry.py",
+      "original_sha256": "a8032f621f07cfa30fcb41cd28a12afcad7e3255ff74c01a17afccb50d5932ac",
+      "distributed_sha256": "9474e63428eed299e2dbdc19a798cb4c1d63fbb0825601f0788744b58df12160",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/paired_CT13_20261118/unified_patient_seed.py",
+      "original_sha256": "506681f4c87439f746aedc9eed0060a1ede4b26202f610984b7ce9b16bedf72e",
+      "distributed_sha256": "8eb50fbc8d10d2d3d8de0efcb44f41c91a00745380b309bd245def5a0bed653f",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/analyze.py",
+      "original_sha256": "58e045b459dc3ea6d4cd3221583c0b9a45f7944871db211601e82369293affb5",
+      "distributed_sha256": "154836dc35bff1c7bf51a65fe14e23c1eec3f4d87950b873f10a573ecf0c1ad3",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/check_native.py",
+      "original_sha256": "a85800f124f47c1e3b34b61d44c55ae14ad2f4bde51e162f384ca407fe318ca1",
+      "distributed_sha256": "7d2b55576abf72becd44a6830db32b7b873fa31dd6d165d59bd06f2f190814fe",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/generate.py",
+      "original_sha256": "e5ae493f2189747cad5d941b379cfdb41a1ba357500c56320fb9fc6e63efb63a",
+      "distributed_sha256": "11e3e7b36c4b0a400551f86f24bcc03d61bd2be57d728e1973852bcb1be767ec",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/pilot_assembly.py",
+      "original_sha256": "c93ba813d922399cfafcf110642ab9285fae14a30bf2685920fc264f14ed42aa",
+      "distributed_sha256": "6e2cd256324dfda49bcf4f139799ea45b21e22839cb30f63cafa4e97ca07da63",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/render_summary.py",
+      "original_sha256": "b0eb1fa4f537372aa0b86b8a11f613596b93b43e204684c70460929bab23a987",
+      "distributed_sha256": "899d6657673975fea2038db10922e296babd1c5fd6652e64ed601975d2c30c69",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/response_curves.py",
+      "original_sha256": "29f32db4040645a7626d8068df8a8b0f1d649de965966119550991905ec2b9ee",
+      "distributed_sha256": "3a422261e931dd27cdc3e78cbc94e80448b93d7fa066b06cc4af0394c7a2bf8e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/t10_solver.py",
+      "original_sha256": "8416dc4ccf3e7a61a6704a2b654d6e3c31ed845227726dad9265067795ab4c7f",
+      "distributed_sha256": "16b9ae4d0ecb599c0d24c1b6c17253b862cf0ee381c8a16f991a06a7e7cd6a83",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/surrogate_20261124/train.py",
+      "original_sha256": "852e24bcc7c7b475025a54cb2f46e6ac8a02db63d82fb65b8df20ccbd1b36897",
+      "distributed_sha256": "98be984c31138b420e29446eccb2cd28cad6e96ca4f392230539571319647565",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/no_cl_bundle/no_cl.py",
+      "original_sha256": "bc11d1f44ffe27ce53307adc4788f3737f230b3ac83f4fd8b7b3af3a590e3594",
+      "distributed_sha256": "208362f5832df1541531dd2274cde3db49e7fef44497f88a349cd1bb0a2ba499",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/parameterized.py",
+      "original_sha256": "e2c3b286667619519650adb8d0eaa91dd5a4b60e59495a2c285ab10f6687dfc2",
+      "distributed_sha256": "921d414cce7e94ff789f9c8264bcb988b0dc98e50eeb1121572092747ceb1161",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "research/measurement_prior.py",
+      "original_sha256": "b219da80305ba539ca08772ae8261200c30dd9230772820da9def637b4d70af0",
+      "distributed_sha256": "9b2f919d3ceab4d2f8dd103251275cf2ec75551586126532951005373116dc34",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/anatomy.py",
+      "original_sha256": "9c0a1c150921be568ea6c2ecccfe9d5efdface2198fc22f737e9eea446648e69",
+      "distributed_sha256": "f20e063aec6e65fb845ec5239b1622e67e0331af4778e7e69bf21a9b9767bc1e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/ansys.py",
+      "original_sha256": "c443179fa316ed5d8d43183d2aae75650361cedff776e2752764e0092dc41098",
+      "distributed_sha256": "fc60fbef906cb113e2e05f38effdfaf0cdd2d85904fd1a0d39bf2f9a16d5edfc",
+      "machine_path_literals_replaced": 1
+    },
+    {
+      "path": "spinefe/bodyfit.py",
+      "original_sha256": "578fac497469645e363e7d4487e06c5d39ab5b4bc6a2de90582260675c9eca03",
+      "distributed_sha256": "0ec5766d3ca27fac74039dbbefa0ee488b2b2995edc58d62fae2a0c7f3e34843",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/case_paths.py",
+      "original_sha256": "827a35696f075ac3733cbb75fad7ec1c8e70384d451c17a76bc016f28a498396",
+      "distributed_sha256": "7de01620a973c57e48f62deb5c0d318dc13e0926a8dc1af489464472e3b11496",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/cli.py",
+      "original_sha256": "7cb85b1ce7e7d1bc74e523c241bdf1df337a28e1889479cdbcd00013ca6d3d84",
+      "distributed_sha256": "25ec50caa0415474bd0294d707b3b85ebfea1259f989fccd4b3ba8fe90edfb31",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/common.py",
+      "original_sha256": "67f6816003339086c0d42e8c843c5eeddc08aedaf4529afd6e0447b280f816ad",
+      "distributed_sha256": "6520342de6d95a7283d029521f59cb1dce6de67afab58208844b03a26f952e23",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/components.py",
+      "original_sha256": "31d297c874f985aed030b2309e9438dfd27920f51e4376cbee871fa63273a64e",
+      "distributed_sha256": "2f7633cc7f8ad3112918aa1841ba18ae01f49913c1a15e2236ff3480ae8a8185",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/component_run.py",
+      "original_sha256": "8fc257a32b23ab88623e5417503fd8f537233c399d632fcbad4dc9cccca6f089",
+      "distributed_sha256": "b6e2323184630e86f0627902a377de0ed59e389dc07918040e26ee7beb7603ef",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/facet_cartilage.py",
+      "original_sha256": "84abdf0cf42604aec8bd25875e12057812714ff8f98ff4ccc281d82dfb18abce",
+      "distributed_sha256": "d539711bb5702e68b8515c618c4db1a08a40d833cc99b883642801a4414c8ac3",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/facet_overlay.py",
+      "original_sha256": "1184a68d0b1696b051417616947de46b811b788bf77ec725e5ea2bddef46d3f5",
+      "distributed_sha256": "033d00cce10a82cdbdbe9755c9e38623a2c2a4f8d3727e245fdb6673a3afc2d9",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/geometry_review.py",
+      "original_sha256": "0312c8d7578a0163da4d47cdf06adfcd97a14ac745f941401234203e7281dd16",
+      "distributed_sha256": "a2808a8dab99ae945b9ac086d2e2339df1af9e013f39dae0e35ab6424a6f7a00",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/geometry_review_finish.py",
+      "original_sha256": "c7073d966302692d6f8298b8fec7bbd2d15b3ca2277e4bafc4a16420435a11b5",
+      "distributed_sha256": "a0d1dd4faeb0fe404306bc13cf74f778aca63a167fddc21670aea8a7dd2ff74e",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/geometry_review_package.py",
+      "original_sha256": "1197f1c9730edb693e3e36901a0cde1773178dc8d8e20f91ddcf328d2ba17e88",
+      "distributed_sha256": "a0d6e77b46082fdefc3d8543fdf7b83ab1a73c297104df45efad9df73a05e279",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/geometry_review_view.py",
+      "original_sha256": "ea057b17deb29ae87b5a10d6d837175d29179e0b20ad5852d7ee9d313da5e9fa",
+      "distributed_sha256": "9940fd77ea9f0cd9d216e5875e56397340358a9348e909ef75de9fcfa7d4539a",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/imaging.py",
+      "original_sha256": "608231a9fd33348deba52f3ca37ca7c45202a17eeccda35168a52292eaaa72ca",
+      "distributed_sha256": "7c582a28a018fae2879392d4652f6283b30d604dbd9a514020f308845c2e1d67",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/inference.py",
+      "original_sha256": "792a1a992ba03e790e6b8a9f58715b5005837cdabf17ac2dbe16df5dde4d571f",
+      "distributed_sha256": "541ee4b4241108b15389d1326d0054a5535c72aa47f842b1becc80d83edd3d35",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/ligament_priors.py",
+      "original_sha256": "7d0748a288f796d2144c559f1e17f3fce259be034dd4f6d52eca4c3af3cdd6e9",
+      "distributed_sha256": "7d6d3aad35ee630dd5162f56b9524a4e35487bdd43ff51c29f2d3384b173e377",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/linear.py",
+      "original_sha256": "3431b1cfc469ba5e34905bf29199867b637cb4624878d667769665e01ea768d6",
+      "distributed_sha256": "d77f61b8c5a8faaecf85c0d209d544ca8bd60323a307785be4ab11452a96eb5d",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/meshing.py",
+      "original_sha256": "8bbf1afbe47efa050645697ab7b69bfcbd4daf218b82ed09c955af7fdf5ec8c6",
+      "distributed_sha256": "749214d2411cd1e7a4b03a5f0ad4cec9491adbb05091fba904a044e09958491b",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/mesh_repair.py",
+      "original_sha256": "aa2efc0c22693fe1d342535aac747b040acb626102bf177c14dc334f9d40ee1a",
+      "distributed_sha256": "61e6bcbcf7abc349641ff47dc9f537242d21572e367328f42e6b3f51f4d45180",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/nonlinear.py",
+      "original_sha256": "83081d508794082300c945800f184edab3dc1e1be866cf1071b8f565a28034e3",
+      "distributed_sha256": "434c687c197280eff571792c8efe67e5ce843fe728b236359e1401f4a1732682",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/pressure_interfaces.py",
+      "original_sha256": "29809b1570ab9ad0e0f7667626b2a8d5006055e764e4a02f503c0b2762b8f201",
+      "distributed_sha256": "da901738aa115332a4f02056c5f0c51df2313f0ac89d03aaf0281a6a9727a784",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/preview.py",
+      "original_sha256": "0b01092a5ed7fc1632d6b780a3a6149ac3a40bc795df658b2d0d2cdd266c6468",
+      "distributed_sha256": "de59c5c7ed9399379b68faf5186cd2b983ba2310ba72cb07f37ab5fe430935d0",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/replay.py",
+      "original_sha256": "6c77e0d2cb72f68762235baaab7dc4787209c6d368556ef3e3a3cfe8cd4de2c3",
+      "distributed_sha256": "aa21e362da634c1582314afbd1c14a1059777b95789a70c1d1943d984b5b1264",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/softmesh.py",
+      "original_sha256": "46625ab9a7391d6e161b4fc4d38f8ab4986b0f5f9b6fd0c0106b04bffd4baa88",
+      "distributed_sha256": "fb2e4877d3853bd35df5023389c4ee787fb6e9130f998cb9fd65a93056fe37c1",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/solidworks.py",
+      "original_sha256": "670c3a13a00ba07cd2cb1a920421af423e95f7f24709129b2d969c20b91f45eb",
+      "distributed_sha256": "27db76e214e053b67e3607a56da8b3ed2c13263fef0fb633ca42816eace71f70",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/spring_connections.py",
+      "original_sha256": "a214f945d366af1b50c2f778063d4b8c5a42d517d2afc0e2d1d0e1b33881b191",
+      "distributed_sha256": "497f8c2ab4f31e5466af67d05b2adfc492e11bd567c859db9fd5e4e0929ff8fb",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/surface.py",
+      "original_sha256": "53cfea9d20b40af7dd69d8ea2c0a778f460ff840a1805e319fe78ec743177864",
+      "distributed_sha256": "79b2d9d224789310ae95d944b3f858420236b409702d0c9b11a7514f1c6a5970",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/surface_review.py",
+      "original_sha256": "4525775e5d1ede2658a6b35e87942e408e0ac5130f64a63a9dd172c86df72fac",
+      "distributed_sha256": "01c5be755a9a1db460691bbf8dc7ae0db19c6327b30c9fff3407114c930f5c0c",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/viewer.py",
+      "original_sha256": "efb39dd10d291cf169a71715fb81635a5030cefdf69f3a46999ef9321b91fa9c",
+      "distributed_sha256": "fbfe5683ea5700605e3d07b21f513831bfefccfe93745d32d649adc8e59d4fc9",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "spinefe/__init__.py",
+      "original_sha256": "84cf913000325ba99847707b64e46790dde848ad62cdcd6f855cff31d58ae8c2",
+      "distributed_sha256": "bbcff89adf3ef5c0ca8bf7b6f2ab3867a949c5bd85cf5bc7d281af3cee90eb8d",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/bmmb_revision/compute.py",
+      "original_sha256": "c4213965233353d927a1eb459a6e8fd98610bf52366e8644b4d458947dd8d5ef",
+      "distributed_sha256": "9d5835ec7a238990d5683bf6c3507aba43c11b6f11f8453f5d498fdc3207c707",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/bmmb_revision/extra_surrogate.py",
+      "original_sha256": "966d05b6f8b3255deb0b733e8f9fc4f1e9942e05dd18cd797d4b2bd659714c4b",
+      "distributed_sha256": "df31797f1dfa49dd9c08a45e4478f2451aa4dd4af337015aff887bbbf7aac03a",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/r1_r2_ethics13_20261125/cohort13_analysis.py",
+      "original_sha256": "50801f719adbbfabf3086350717e0f3931eab812ccf33bc1ee5b4e06f8a17eeb",
+      "distributed_sha256": "ed8b03cec712b9bf24baffa2cea67c01cde920f9ec0ceac75fd5f0927a620b39",
+      "machine_path_literals_replaced": 2
+    },
+    {
+      "path": "research/scratch/r1_r2_ethics13_20261125/inverse13_demo.py",
+      "original_sha256": "f2f0a5524db3b04f006ad98a05f234635846136dc9c285221963bcc6eab0dfb8",
+      "distributed_sha256": "a5afdab7014727db92392a8d6ef269cd90879164f3368a8b4dc71047a588a5d5",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/r1_r2_ethics13_20261125/build_nonlinear_disc.py",
+      "original_sha256": "e2b77b24efe16311574b6b0a9cb252b16fae65eee883853e5b6412ce4232b2d5",
+      "distributed_sha256": "c73b18a7528db1fda210f69cdc232e1576ed8634ede1ca9bac82a211b57cad10",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/r1_r2_ethics13_20261125/filter_compressed_fibers.py",
+      "original_sha256": "b462c86c1a81097cbdae463e376435ae1aefc328f228f23ad54a90c8123c5788",
+      "distributed_sha256": "dbdd686d119c7f4e47afa96f9c7b7640b40b140f13fa4e9bc38daeda75bdedf3",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/r1_r2_ethics13_20261125/extract_nonlinear.py",
+      "original_sha256": "dc978527b1431a839ee463a9c52b153756aa99eb87d16b40347f510a0592df41",
+      "distributed_sha256": "d080d8a0e1ba2c8899702c61e4179174cb7b2485658a46044306145b73673e9c",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/cmpb_submission_revision/recompute.py",
+      "original_sha256": "f69e8b2b01a782a4f112366399c3ce41e5dba03a27717660dc59afed22479000",
+      "distributed_sha256": "1c12cc6e407a54294da977691abafbb7ba4789a96c9b10e7dbb6c365c3042fdc",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/cmpb_submission_revision/audit_odb.py",
+      "original_sha256": "0396394cd726fc400a77980390a0d3c482eb94b64fbcbaf937998066a6359d66",
+      "distributed_sha256": "a87473b59cbf5badfe37932f0d95d002be1ed544092f57a30768ad789ef9c610",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/final_checklist/compute.py",
+      "original_sha256": "118bd2fc985e5817c332a231c4b5ab2efec1867788d1fcc643d7f7a86f25baff",
+      "distributed_sha256": "2a2f7b6ec778269d59459029a3820543d1a00be481a8a6a3361c9cfee3b78897",
+      "machine_path_literals_replaced": 0
+    },
+    {
+      "path": "research/scratch/evidence_revision/curved_reference.py",
+      "original_sha256": "5baf30d2013def1f335ffa615e8a108c303a94e7543dbed56c82dd4b034214b0",
+      "distributed_sha256": "06761e9febd1e1bf7fcbc13c1ce6dd1b1228d460aefed11d7cd37a4fb29ce3e7",
+      "machine_path_literals_replaced": 2
+    }
+  ]
+}

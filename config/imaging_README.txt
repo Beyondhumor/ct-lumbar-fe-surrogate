@@ -1,0 +1,1 @@
+Imaging preprocessing settings from the original CT pipeline. The legacy anatomy setting uses 0.8 mm endplates; the research T10 mesher separately uses its explicit 0.5 mm setting. These are separate pipeline stages, not interchangeable solver configurations. Review inferred anatomy and original CT before creating the neutral research carrier.
